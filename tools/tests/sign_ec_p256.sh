@@ -1,7 +1,7 @@
 #!/bin/sh -x
 set -e
 
-KEYID=eckey
+KEYID=eckey256
 
 HEXID=$(echo -n ${KEYID} | xxd -ps)
 
